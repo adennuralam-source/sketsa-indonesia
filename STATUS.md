@@ -18,7 +18,7 @@ Terakhir diperbarui: 28 Desember 2026.
 
 ## Cara mengulang satu klip
 
-`python3 kode/sambung.py 2 Ep01-Klip-02-Garis-Merah` merender gambar, membuat bunyi, dan menyambungnya ke folder `hasil/`. MP4 yang sudah jadi disimpan di Releases, rilis `episode-01`.
+`python3 kode/sambung.py 2 Ep01-Klip-02-Garis-Merah` merender gambar, membuat bunyi, dan menyambungnya ke folder `hasil/`. MP4 yang sudah jadi tempatnya di Releases, rilis `episode-01`. Claude nggak punya izin membuat rilis, jadi Aden yang mengunggah.
 
 | Berkas | Isinya |
 | --- | --- |
@@ -45,7 +45,9 @@ Adegan 1 sampai 20B versi 11 menit 42 detik pernah dibuat, dengan kostum lama.
 
 ## Yang harus diunggah Aden
 
-Berkas ini cuma ada di laptop Aden atau di chat lama. Unggah ke GitHub lewat **Releases**, buat rilis bernama `episode-01-lama`, karena beberapa berkasnya terlalu besar buat folder biasa.
+**Rilis `episode-01` (belum ada):** `Ep01-Klip-01-Desa-yang-Dihapus.mp4` dan `Ep01-Klip-02-Garis-Merah.mp4`, dikirim Claude di chat 28 Desember 2026.
+
+**Berkas versi lama:** cuma ada di laptop Aden atau di chat lama. Unggah ke GitHub lewat **Releases**, buat rilis bernama `episode-01-lama`, karena beberapa berkasnya terlalu besar buat folder biasa.
 
 1. MP4 adegan 1 sampai 5, dan 12.
 2. ZIP adegan 13 kalau ada (kode dan posenya nggak ada di project ini).
