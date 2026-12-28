@@ -109,7 +109,7 @@ Mode suara: T tenang, S sedih, R tarung, J jurus. Tulisan bunyi seperti BRAK cum
 
 ### 15. Coretan yang berkedip (7:39–8:02) · 2D
 
-- **Gambar:** malam, lentera, Buku Nama. Coretan berkedip. Semeru berhenti, ikut berkedip, jeda satu detik. Coretan melompat keluar dan menunjuk cap bergambar timbangan.
+- **Gambar:** malam, lentera, Buku Nama. Coretannya masih garis arang tanpa warna, lalu berkedip. Semeru berhenti, ikut berkedip, jeda satu detik. Waktu coretan itu melompat keluar, warnanya menyala satu per satu: kuning, toska, biru, lalu lengan dan kakinya. Dia berubah jadi panah dan menunjuk cap bergambar timbangan.
 - **Narasi (T):** Malam itu, dia menulis nama pertama di bukunya. Mbah Karso. Di halaman sebelahnya, ada coretan lama. Coretan itu berkedip. Semeru ikut berkedip. Lalu coretan itu melompat keluar, dan menunjuk tanda tangan yang kedua. Di sebelahnya ada cap. Gambar timbangan.
 
 ### 16. Cuplikan episode 2 (8:02–8:16) · 2D
@@ -145,7 +145,7 @@ Semua tempat 3D episode ini sudah pernah dibuat, jadi nggak ada yang perlu diren
 | 8 | `tambang()`, pose `md_seret`, `md_angkat` | Semeru menyibak jubah |
 | 9 sampai 13 | Kode, tempat, dan bunyi adegan 14 sampai 19 | Badan Semeru diganti |
 | 14 | `tambang_tertimbun`, `md_lari`, `surat` | Penghitung 1 dari 5 |
-| 15 | `buku_nama`, `cr_kedip`, `cr_intip`, `cr_lompat`, `lentera` | Cap timbangan |
+| 15 | `cr_sketsa`, `cr_sketsa_merem`, `cr_senang`, `cr_panah`, `lentera` | Cap timbangan, halaman buku dengan Coret baru |
 | 16 | `kartu_akhir` | Tiga gambar cuplikan |
 
 ## Ejaan khusus buat rekaman

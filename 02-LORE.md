@@ -54,7 +54,7 @@ Cuma ini yang perlu dipahami penonton.
 
 | Tokoh | Peran | Kartu nama di layar |
 | --- | --- | --- |
-| **Coret** | Coretan hidup dari buku Semeru. Nggak bisa bicara, bisa berubah bentuk | CORET, coretan hidup |
+| **Coret** | Coretan krayon yang hidup dari buku Semeru. Nggak bisa bicara. Perasaannya lewat warna ekor, dan dia bisa berubah bentuk | CORET, coretan hidup |
 | **Bu Tum** | Sopir truk warung, galak, tahu lebih banyak dari yang dia bilang | BU TUM, sopir warung |
 | **Talang** | Pesilat, bekas preman pasar, sok keren. Bergabung di episode 6 | TALANG, bekas preman |
 | Lompo, Rinjani, Raya, Gama | Kru berikutnya, sesudah musim 1 | – |
@@ -109,7 +109,7 @@ Tiap episode menghasilkan satu dari dua itu. Di akhir seri, daftar pelaku dan da
 
 | Rahasia | Boleh terlihat | Dibuka |
 | --- | --- | --- |
-| Coret adalah adik Semeru, sekaligus naratornya | Jambul dan dua garis pipi yang sama, tanpa dibahas | Narator keceplosan "kakak" sekali di akhir episode 10. Penuhnya di akhir seri |
+| Coret adalah adik Semeru, sekaligus naratornya | Jambul dan dua garis pipi yang sama, tanpa dibahas. **Baju kuning dan celana toska adiknya jangan pernah dipakai Coret**, itu terlalu gampang ditebak | Narator keceplosan "kakak" sekali di akhir episode 10. Penuhnya di akhir seri |
 | Nama adiknya, Lintang | Cukup "adiknya" | Akhir seri |
 | Bu Tum bekas juru stempel yang mengecap penghapusan desa | Tangannya gemetar | Belum ditentukan, tanya Aden |
 | Garis pipi ketiga: umur 17, menggambar anak hilang seolah bahagia | Gambarnya saja | Babak 2 |
@@ -131,4 +131,5 @@ Tiap episode menghasilkan satu dari dua itu. Di akhir seri, daftar pelaku dan da
 | Merah tiba-tiba muncul di tahun kedua belas tanpa alasan | Dia baru berani melukis gunungnya tahun ini | Menutup lubang cerita, sekaligus menanam rahasia Babak 5 |
 | Umur 7 sudah melihat retakan merah, padahal pensilnya belum ada | Bakatnya dari Semeru sendiri. Pensilnya cuma menguatkan | Menutup lubang cerita |
 | Kerajaan dan Kekaisaran dipakai bergantian | Narator selalu bilang **Kekaisaran** | Satu istilah, satu lawan |
+| Coret abu-abu, garis tipis, berbadan | Kepala berkaki penuh warna krayon | Dulu hilang di layar kecil. Bentuknya sekarang persis cara anak umur empat tahun menggambar orang |
 | Delapan kerajaan dikenalkan dari awal | Disimpan sebagai latar | Penonton baru cukup tahu tiga aturan dunia |

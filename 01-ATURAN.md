@@ -53,6 +53,7 @@ Selain itu:
 
 - **Konteks 13 detik**, kata-katanya tetap, yang diganti cuma angkanya:
   > Semeru, satu-satunya yang selamat dari desa yang dihapus dari peta. Pensilnya nggak bisa bohong. Yang disembunyikan, muncul merah. Dia mencari lima pelakunya. Satu sudah ketemu.
+- **Tiga gambar konteks**, satu per kalimat, di `aset/konteks/`: peta desa yang dihapus, pensil yang memunculkan merah, lima kartu pelaku di tali jemuran. Tiap episode cuma mengganti daftar `KETEMU` di `kode/konteks.py`.
 - **Penghitung "X dari 5"** muncul di konteks dan di bayaran. Emas berarti ketemu, abu-abu berarti belum.
 - **Kartu nama** tiap kali tokoh muncul pertama kali di episode itu: nama dan tugasnya, paling banyak empat kata. Contoh: BU TUM, sopir warung.
 - **Aturan yang dipakai selalu disebut lagi** dalam satu kalimat. Contoh: "Penghapusnya bisa menghilangkan apa saja. Harganya, satu kenangan."
@@ -61,12 +62,12 @@ Selain itu:
 
 ## 3. Gaya gambar
 
-Contohnya di `aset/CONTOH-GAYA.jpg`.
+Contohnya di `aset/CONTOH-GAYA.jpg`. Gaya 2D-nya disebut **krayon dan spidol**: warna krayon yang butirannya kelihatan, garis luar spidol hitam tebal, di atas kertas.
 
 | | 2D, bawaan | 3D, pengecualian |
 | --- | --- | --- |
 | Dipakai untuk | Semua adegan cerita, dialog, kilas balik, peta, kartu, penutup | **Cuma dua:** pemandangan dan pertarungan |
-| Latar | Bentuk datar, garis spidol hitam, serat kertas, 3 lapis | Alam sinematik |
+| Latar | Krayon dan spidol di atas kertas, 3 lapis. Alatnya di `kode/goresan.py` | Alam sinematik |
 | Batas | Paling banyak 4 warna latar per tempat | Pemandangan paling banyak 2 per episode. Pertarungan 1 tempat |
 | Gerak | Gerak siap pakai, lihat bagian 5 | Gaya tarung yang disetujui 27 Desember 2026 |
 
@@ -109,6 +110,18 @@ Acuan tunggal: `aset/tokoh/SEMERU-DESAIN-BARU.jpg`. Versi transparannya `semeru-
 - Kepala sama persis dengan desain lama, jadi potongan kepala, ekspresi, dan pita lama tetap dipakai.
 - Tokoh lain tetap mengikuti `aset/tokoh/SEMUA-TOKOH-v2.png`.
 
+## 4b. Coret, desain baru
+
+Acuan: `aset/LEMBAR-CORET.jpg`. Semua posenya di `aset/pose/cr_*.png`, dicetak oleh `kode/coret.py`. Coret lama yang abu-abu bergaris tipis **nggak dipakai lagi**.
+
+- **Bentuk:** kepala berkaki, tanpa badan, seperti anak umur empat tahun menggambar orang. Jangan diberi telinga, baju, atau warna kulit manusia.
+- **Warna:** kuning, toska, biru berlapis, karena krayonnya habis di tengah jalan. Lengan jingga, kaki merah muda.
+- **Selalu ada:** jambul hitam, dua garis di pipi kanan gambar, satu gigi, dan pinggiran kertas putih seperti habis digunting. Pinggirannya bikin dia tetap kebaca di latar gelap dan 3D.
+- **Perasaan:** ekornya berubah warna. Jingga senang, merah muda kaget, biru sedih, ungu takut. Jambulnya layu kalau sedih atau takut. Merah menyala nggak pernah dipakai.
+- **Berubah bentuk:** panah, payung, tanda tanya. Warna, jambul, dan garis pipinya selalu ikut.
+- **Di halaman buku** dia belum berwarna (`cr_sketsa`). Warnanya menyala waktu melompat keluar.
+- Tingginya sekitar 45% Semeru.
+
 ## 5. Hemat token
 
 Urutannya dari yang paling menghemat.
@@ -148,8 +161,8 @@ Acuan semua berkas: GitHub [adennuralam-source/sketsa-indonesia](https://github.
 ```
 CLAUDE.md   01-ATURAN.md   02-LORE.md   03-MUSIM-1.md   STATUS.md
 naskah/     EPISODE-01.md ...
-aset/       tokoh/  pose/  benda/  tempat-3d/  font/  CONTOH-GAYA.jpg
-kode/       narator.py, musik.py, panggung2d.py, contoh_gaya.py, potong_semeru.py
+aset/       tokoh/  pose/  benda/  konteks/  tempat-3d/  font/  CONTOH-GAYA.jpg  LEMBAR-CORET.jpg
+kode/       narator.py, musik.py, goresan.py, coret.py, konteks.py, contoh_gaya.py, potong_semeru.py
 episode/01/ naskah rekaman, waktu tiap kalimat, narasi kasar
 arsip/v1/   semua berkas versi 1, cuma buat diambil bagiannya
 ```

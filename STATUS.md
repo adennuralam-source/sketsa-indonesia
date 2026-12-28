@@ -8,12 +8,13 @@ Terakhir diperbarui: 28 Desember 2026.
 
 | No | Pekerjaan | Status |
 | --- | --- | --- |
-| 1 | Aden menyetujui naskah Episode 1 dan `aset/CONTOH-GAYA.jpg` | Menunggu |
+| 1 | Aden menyetujui naskah Episode 1, `aset/CONTOH-GAYA.jpg`, dan `aset/LEMBAR-CORET.jpg` | Menunggu |
 | 2 | Bank pose Semeru baru, 16 pose per potongan badan | Belum |
-| 3 | Mesin 2D yang membaca data JSON | Belum. Baru ada bibitnya di `kode/panggung2d.py`, yang menggambar foto diam |
+| 3 | Mesin 2D yang membaca data JSON | Belum. Alat gambarnya sudah ada (`kode/goresan.py`), tapi baru bisa membuat gambar diam |
 | 4 | Narasi Episode 1 direkam final | Belum. Versi kasarnya di `episode/01/suara/`, sekali ambil dan belum dicek ucapannya |
 | 5 | Klip 1 sampai 16 | Belum |
 | 6 | Sambung, thumbnail, deskripsi | Belum |
+| 7 | Konteks 13 detik, dipakai mulai Episode 2 | Tiga gambarnya jadi. Belum digerakkan |
 
 ## Nasib Episode 1 versi lama
 
@@ -24,6 +25,7 @@ Adegan 1 sampai 20B versi 11 menit 42 detik pernah dibuat, dengan kostum lama.
 | Adegan 2 sampai 5 | Dipakai, dipotong, dan suaranya diganti. Tokohnya masih Semeru Kecil, jadi nggak kena ganti kostum |
 | Adegan 1, 7, 12, 13 sampai 20B | Tempat, gerak, dan bunyinya dipakai. Semeru digambar ulang |
 | Adegan 6, 8 sampai 11 | Nggak dipakai |
+| Coret abu-abu di adegan 20B | Nggak dipakai. Diganti desain baru |
 | Draf opening logo C, 14,4 detik | Dipotong jadi 5 detik |
 | Tiga thumbnail Episode 1 | Semerunya masih kostum lama, jadi perlu diganti |
 
