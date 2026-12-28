@@ -29,6 +29,9 @@ Terakhir diperbarui: 28 Desember 2026.
 | `aset/tempat-3d/ep02/`, `kode/blender/` | Sawah terasering, gudang dalam dan luar, lumbung, beserta cara membuatnya di Blender |
 | `kode/semeru.py` | Semeru depan (biasa, kedip, kaget, sedih, meringis) dan belakang |
 | `kode/bunyi.py`, `episode/02/kode/bunyi_ep.py` | Alat musik dan bunyi per adegan |
+| `kode/danau.py` | Pemandangan 3D danau, versi hidup dan versi berkarat |
+| `kode/rekam_final.py` | Rekam narasi berkali-kali, pilih yang ucapannya paling jelas |
+| Konteks 13 detik (`aset/konteks/`) | Tiga gambarnya jadi, belum digerakkan. Nggak dipakai di Episode 2, jadi paling cepat dipakai di Episode 3 |
 
 Pelajaran: bunyi keras jangan jatuh di kata penting, dan cek ucapan di campuran akhir. Asap di adegan 3D pakai yang lembut, bukan gumpalan bergaris.
 
@@ -38,7 +41,7 @@ Pelajaran: bunyi keras jangan jatuh di kata penting, dan cek ucapan di campuran 
 | --- | --- | --- |
 | 1 | Klip 1 "Desa yang dihapus", 16 detik | Jadi, dipakai juga di Episode 2 |
 | 2 | Klip 2 "Garis merah", 33 detik | Jadi |
-| 3 | Klip 3 sampai 16 | Belum. Menunggu keputusan Aden: lanjut versi baru, atau pakai versi lama 11 menit |
+| 3 | Klip 3 sampai 16 | Belum. Menunggu keputusan Aden: lanjut versi baru, atau pakai versi lama 11 menit. Klip 3 sampai 5 butuh MP4 adegan 2 sampai 5 lama dari Aden |
 
 Mengulang satu klip: `python3 kode/sambung.py 2 Ep01-Klip-02-Garis-Merah`.
 
