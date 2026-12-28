@@ -16,7 +16,7 @@ Terakhir diperbarui: 28 Desember 2026.
 
 - **Adegan 1** memakai klip 1 Episode 1, keputusan Aden. Klip 2 "Garis merah" nggak dipakai di Episode 2.
 - **MP4** dikirim di chat dalam dua bagian, karena berkas utuhnya 499 MB dan melewati batas kirim. Dua bagian itu tinggal ditempel berurutan. Tempat simpannya Releases, rilis `episode-02`, diunggah Aden.
-- Merakit ulang dari nol: `python3 episode/02/kode/buat.py`.
+- Merakit ulang dari nol: `python3 episode/02/kode/buat.py`. Tiap bagiannya sudah dites, tapi belum pernah dijalankan sekali jalan sampai habis.
 
 ## Alat yang dipakai lagi di episode berikutnya
 

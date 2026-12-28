@@ -4,7 +4,7 @@ from gudang3d import *
 DUR=31.2; T=waktu(9); L=Layar(); K=semua(SEN); TR=Gbr(A+'benda/truk.png',j=(832,930)).warnai((.62,.52,.60),(1.,.6,.3),.4)
 def s_luar(t):
     z=1.02+.030*t; L.isi('#30303F')
-    with L.kamera(z,940-6*t,560):
+    with L.kamera(z,max(940-6*t,W/2/z+1),min(560,H-H/2/z-1)):
         L.tempel(BG('luar','l',terang=1.02,mekar=.25),W/2,H/2); x=lerp(-160,700,ss(0,4.4,t)); L.bulat(x,1012,190,10,'#120A08',al=.35); L.tempel(TR,x,1016+2*sin(t*31)*(t<4.2),.27); K['sm'].gambar(L,x+107,860+76+2*sin(t*31)*(t<4.2),.083,t,bayang=False,kaki=False,angin=1.5)
     motes(L,t,30,.4)
     if t>.5: L.tempel(teks('16.50',150),1640,190,lewat((t-.6)/.3) if t>.6 else 0,.04,byg=(10,14,.4))
