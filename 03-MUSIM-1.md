@@ -1,6 +1,6 @@
 # Musim 1: sepuluh episode
 
-Versi 2, 28 Desember 2026. Mengganti CERITA.md. Naskah penuh Episode 1 ada di `naskah/EPISODE-01.md`. Episode 2 sampai 10 di sini masih kerangka, dan naskahnya ditulis satu per satu waktu mau dikerjakan.
+Versi 2, 28 Desember 2026. Mengganti CERITA.md. Naskah penuh Episode 1 dan 2 ada di `naskah/`. Episode 3 sampai 10 di sini masih kerangka, dan naskahnya ditulis satu per satu waktu mau dikerjakan.
 
 Semuanya sekitar 8 menit dan memakai peta 8 menit di `01-ATURAN.md`. **Kunci** adalah petunjuk yang ditanam di bagian kasus dan dipakai di jurus.
 
@@ -18,6 +18,8 @@ Semuanya sekitar 8 menit dan memakai peta 8 menit di `01-ATURAN.md`. **Kunci** a
 | 10 | Garis Terakhir | Menara Tuan Besar | Tuan Besar | Garis Terakhir | Tanda tangan Tuan Besar | 3 dari 5 |
 
 ## 2. Tujuh Tangan
+
+Naskah penuhnya di `naskah/EPISODE-02.md`, dan itu yang berlaku kalau berbeda dengan kerangka ini.
 
 - **Kaitan:** sepiring nasi, lalu waktunya mundur: piring, karung, truk, sawah. "Buat yang makan, sepuluh ribu. Buat yang nanam, harganya satu sawah."
 - **Taruhan dan waktu:** Pak Mitro panen besar, tapi sore ini sawahnya disita karena utangnya malah naik.
