@@ -2,33 +2,45 @@
 
 Terakhir diperbarui: 28 Desember 2026.
 
-**Posisi:** klip 1 dan 2 Episode 1 jadi (total 49 detik). Berikutnya klip 3.
+**Posisi:** Episode 2 "Tujuh Tangan" selesai, 8 menit 9 detik. Menunggu komentar Aden.
 
-## Urutan berikutnya
+## Episode 2
 
-| No | Pekerjaan | Status |
-| --- | --- | --- |
-| 1 | Klip 1 "Desa yang dihapus", 16 detik | Jadi |
-| 2 | Klip 2 "Garis merah", 33 detik | Jadi |
-| 3 | Klip 3 sampai 5 | Belum. Butuh MP4 adegan 2 sampai 5 lama dari Aden (lihat di bawah) |
-| 4 | Narasi final per klip | Klip 1 dan 2 jadi (`episode/01/suara/klip-01.wav`, `klip-02.wav`). Klip lain masih versi kasar |
-| 5 | Klip 6 sampai 16 | Belum |
-| 6 | Sambung, thumbnail, deskripsi | Belum |
-| 7 | Konteks 13 detik, dipakai mulai Episode 2 | Tiga gambarnya jadi. Belum digerakkan |
+| Bagian | Status |
+| --- | --- |
+| Naskah, 17 adegan (`naskah/EPISODE-02.md`) | Jadi |
+| Narasi final (`episode/02/suara/`) | Jadi. Tiap kalimat dicek ulang di campuran akhir |
+| Gambar, musik, bunyi, sambungan | Jadi |
+| Thumbnail (`episode/02/thumbnail.png`) | Satu versi |
+| Deskripsi YouTube | Belum |
 
-## Cara mengulang satu klip
+- **Adegan 1** memakai klip 1 Episode 1, keputusan Aden. Klip 2 "Garis merah" nggak dipakai di Episode 2.
+- **MP4** dikirim di chat dalam dua bagian, karena berkas utuhnya 499 MB dan melewati batas kirim. Dua bagian itu tinggal ditempel berurutan. Tempat simpannya Releases, rilis `episode-02`, diunggah Aden.
+- Merakit ulang dari nol: `python3 episode/02/kode/buat.py`.
 
-`python3 kode/sambung.py 2 Ep01-Klip-02-Garis-Merah` merender gambar, membuat bunyi, dan menyambungnya ke folder `hasil/`. MP4 yang sudah jadi tempatnya di Releases, rilis `episode-01`. Claude nggak punya izin membuat rilis, jadi Aden yang mengunggah.
+## Alat yang dipakai lagi di episode berikutnya
 
 | Berkas | Isinya |
 | --- | --- |
-| `kode/semeru.py` | Semeru tampak depan (biasa, kedip, kaget) dan tampak belakang (diam, jalan) |
-| `kode/danau.py` | Pemandangan 3D danau, versi hidup dan versi berkarat |
-| `kode/bunyi.py` | Alat musik, bunyi, dan campuran suara |
-| `kode/rekam_final.py` | Rekam narasi berkali-kali, pilih yang ucapannya paling jelas |
-| `episode/01/klip/` | Gambar dan bunyi tiap klip |
+| `episode/02/kode/mesin.py` | Mesin adegan: kamera, tokoh per potongan badan, label, debu, garis kecepatan, retakan, render |
+| `episode/02/kode/latar.py` | Sawah, warung, timbangan, lumbung, gudang, cap, kartu pelaku, tangan merah |
+| `episode/02/kode/gudang3d.py` | Tempat 3D digabung dengan tokoh 2D: cahaya, asap, timbangan raksasa |
+| `aset/pose/warga/` | Pak Mitro, Juragan, Bu Tum, tiga tetangga, anak Bromo, penunggang. Terpisah kaki, badan, dan raut |
+| `aset/tempat-3d/ep02/`, `kode/blender/` | Sawah terasering, gudang dalam dan luar, lumbung, beserta cara membuatnya di Blender |
+| `kode/semeru.py` | Semeru depan (biasa, kedip, kaget, sedih, meringis) dan belakang |
+| `kode/bunyi.py`, `episode/02/kode/bunyi_ep.py` | Alat musik dan bunyi per adegan |
 
-Pelajaran: bunyi keras jangan jatuh di kata penting. Cek ucapan dilakukan di campuran akhir, bukan cuma di rekaman bersihnya.
+Pelajaran: bunyi keras jangan jatuh di kata penting, dan cek ucapan di campuran akhir. Asap di adegan 3D pakai yang lembut, bukan gumpalan bergaris.
+
+## Episode 1
+
+| No | Pekerjaan | Status |
+| --- | --- | --- |
+| 1 | Klip 1 "Desa yang dihapus", 16 detik | Jadi, dipakai juga di Episode 2 |
+| 2 | Klip 2 "Garis merah", 33 detik | Jadi |
+| 3 | Klip 3 sampai 16 | Belum. Menunggu keputusan Aden: lanjut versi baru, atau pakai versi lama 11 menit |
+
+Mengulang satu klip: `python3 kode/sambung.py 2 Ep01-Klip-02-Garis-Merah`.
 
 ## Nasib Episode 1 versi lama
 
@@ -45,6 +57,8 @@ Adegan 1 sampai 20B versi 11 menit 42 detik pernah dibuat, dengan kostum lama.
 
 ## Yang harus diunggah Aden
 
+**Rilis `episode-02` (belum ada):** dua bagian MP4 Episode 2 dan thumbnail-nya.
+
 **Rilis `episode-01` (belum ada):** `Ep01-Klip-01-Desa-yang-Dihapus.mp4` dan `Ep01-Klip-02-Garis-Merah.mp4`, dikirim Claude di chat 28 Desember 2026.
 
 **Berkas versi lama:** cuma ada di laptop Aden atau di chat lama. Unggah ke GitHub lewat **Releases**, buat rilis bernama `episode-01-lama`, karena beberapa berkasnya terlalu besar buat folder biasa.
@@ -59,4 +73,5 @@ Isi `Paket-14-20-A` sampai `D` sudah ada di `arsip/v1/`, jadi nggak perlu diungg
 ## Menunggu keputusan Aden
 
 1. Garis putus di jubah menyambung satu ruas tiap tanda tangan ketemu: pakai atau nggak?
-2. Kapan rahasia Bu Tum dibuka?
+2. Kapan rahasia Bu Tum dibuka? Di Episode 2 dia cuma gemetar waktu membaca catatan tambang.
+3. Episode 1 mau versi baru atau versi lama?

@@ -1,0 +1,16 @@
+[
+{
+"kalimat": "Di Bromo, ada penunggang kuda yang nggak punya bayangan.",
+"mulai": 1.2,
+"selesai": 5.0,
+"cocok": 1.0,
+"terdengar": "Di Bromo, ada penunggang kuda yang nggak punya bayangan."
+},
+{
+"kalimat": "Dan malam ini, ada anak yang ikut naik.",
+"mulai": 6.2,
+"selesai": 8.81,
+"cocok": 1.0,
+"terdengar": "Dan malam ini ada anak yang ikut naik."
+}
+]

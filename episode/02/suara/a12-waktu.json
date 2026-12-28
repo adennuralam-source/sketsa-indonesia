@@ -1,0 +1,37 @@
+[
+{
+"kalimat": "Debunya turun. Seméru mau bangun.",
+"mulai": 1.0,
+"selesai": 3.64,
+"cocok": 1.0,
+"terdengar": "Debunya turun, semeru mau bangun."
+},
+{
+"kalimat": "Tangannya nggak bisa diangkat lagi.",
+"mulai": 4.04,
+"selesai": 6.34,
+"cocok": 1.0,
+"terdengar": "tangannya nggak bisa diangkat lagi."
+},
+{
+"kalimat": "Pénsilnya tergeletak, cuma satu langkah dari jarinya.",
+"mulai": 7.04,
+"selesai": 10.92,
+"cocok": 1.0,
+"terdengar": "Pensilnya tergeletak, cuma satu langkah dari jarinya."
+},
+{
+"kalimat": "Di sebelahnya, Pak Mitro menangis. Bukan karena berat.",
+"mulai": 11.72,
+"selesai": 15.98,
+"cocok": 1.0,
+"terdengar": "Diseblahnya, Pak Mitro menangis, bukan karena berat."
+},
+{
+"kalimat": "Tujuh kali panen. Tujuh kali dia percaya timbangan itu.",
+"mulai": 16.58,
+"selesai": 20.97,
+"cocok": 1.0,
+"terdengar": "Tujuh kali panen, tujuh kali dia percaya timbangan itu."
+}
+]

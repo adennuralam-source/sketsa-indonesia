@@ -1,0 +1,35 @@
+{
+"awal": 0.3,
+"baris": [
+[
+"Sekarang, lihat nasi ini. Buat yang makan, harganya sepuluh ribu.",
+"tenang",
+0.5
+],
+[
+"Kita mundurkan. Dari piring, ke karung.",
+"tenang",
+0.35
+],
+[
+"Dari karung, ke truk. Dari truk, ke sawah.",
+"tenang",
+0.9
+],
+[
+"Buat yang menanam, harganya satu sawah.",
+"sedih",
+0.8
+],
+[
+"Namanya Pak Mitro. Tahun ini, panennya paling besar seumur hidup.",
+"tenang",
+0.4
+],
+[
+"Dan jam lima sore nanti, sawahnya disita.",
+"tenang",
+0.9
+]
+]
+}

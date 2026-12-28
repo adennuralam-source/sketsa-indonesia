@@ -1,0 +1,44 @@
+[
+{
+"kalimat": "Sekarang, lihat nasi ini. Buat yang makan, harganya sepuluh ribu.",
+"mulai": 0.3,
+"selesai": 5.09,
+"cocok": 0.92,
+"terdengar": "Sekarang lihat nasi ini. Buat yang makan harganya 10 ribu."
+},
+{
+"kalimat": "Kita mundurkan. Dari piring, ke karung.",
+"mulai": 5.59,
+"selesai": 8.36,
+"cocok": 0.99,
+"terdengar": "Kita mundurkan dari piring kekarung."
+},
+{
+"kalimat": "Dari karung, ke truk. Dari truk, ke sawah.",
+"mulai": 8.71,
+"selesai": 11.92,
+"cocok": 0.97,
+"terdengar": "Dari karung, ketruk, dari truk kesawah."
+},
+{
+"kalimat": "Buat yang menanam, harganya satu sawah.",
+"mulai": 12.82,
+"selesai": 15.63,
+"cocok": 1.0,
+"terdengar": "Buat yang menanam harganya satu sawah."
+},
+{
+"kalimat": "Namanya Pak Mitro. Tahun ini, panennya paling besar seumur hidup.",
+"mulai": 16.43,
+"selesai": 21.39,
+"cocok": 1.0,
+"terdengar": "Namanya Pak Mitro, tahun ini panennya paling besar seumur hidup."
+},
+{
+"kalimat": "Dan jam lima sore nanti, sawahnya disita.",
+"mulai": 21.79,
+"selesai": 24.69,
+"cocok": 1.0,
+"terdengar": "dan jam 5 soren nanti sawahnya disita."
+}
+]

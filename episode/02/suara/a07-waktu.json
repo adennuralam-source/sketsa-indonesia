@@ -1,0 +1,65 @@
+[
+{
+"kalimat": "Jadi Seméru melukis Pak Mitro, di depan panennya.",
+"mulai": 0.4,
+"selesai": 3.8,
+"cocok": 1.0,
+"terdengar": "Jadi Semeru melukis Pak Mitro di depan panennya."
+},
+{
+"kalimat": "Satu tangan merah keluar dari tanah. Memegang karungnya.",
+"mulai": 4.5,
+"selesai": 8.44,
+"cocok": 1.0,
+"terdengar": "Satu tangan merah keluar dari tanah, memegang karungnya."
+},
+{
+"kalimat": "Tangan kedua, memegang cangkulnya. Tangan ketiga, rumahnya.",
+"mulai": 8.94,
+"selesai": 13.37,
+"cocok": 1.0,
+"terdengar": "Tangan kedua, memegang cankulnya. Tangan ketiga, rumahnya."
+},
+{
+"kalimat": "Empat. Lima. Enam. Tujuh.",
+"mulai": 13.87,
+"selesai": 16.27,
+"cocok": 0.28,
+"terdengar": "M4 5 6 7"
+},
+{
+"kalimat": "Tujuh tangan, di belakang satu orang. Dan dia nggak pernah melihatnya.",
+"mulai": 17.17,
+"selesai": 22.54,
+"cocok": 1.0,
+"terdengar": "Tujuh tangan di belakang satu orang dan dia ga pernah melihatnya."
+},
+{
+"kalimat": "Seméru mundur, lalu melukis seluruh desa.",
+"mulai": 23.34,
+"selesai": 25.94,
+"cocok": 0.97,
+"terdengar": "Semerum undur lalu melukis seluruh desa."
+},
+{
+"kalimat": "Tiap rumah, ada tangannya.",
+"mulai": 26.44,
+"selesai": 28.04,
+"cocok": 1.0,
+"terdengar": "tiap rumah ada tangannya."
+},
+{
+"kalimat": "Dan semuanya menyambung ke satu gudang.",
+"mulai": 28.74,
+"selesai": 31.0,
+"cocok": 1.0,
+"terdengar": "dan semuanya menyambung ke satu gudang."
+},
+{
+"kalimat": "Di pintunya ada cap. Gambar timbangan.",
+"mulai": 31.5,
+"selesai": 34.44,
+"cocok": 1.0,
+"terdengar": "Di pintunya ada cap, gambar timbangan."
+}
+]

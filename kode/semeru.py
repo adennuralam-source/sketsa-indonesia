@@ -89,9 +89,15 @@ def _siap_depan():
             for x in(505,674): kulit(x,592,52,60); g.elips(x+X,598,45,52,(1,1,1),15); g.elips(x+X,600,15,17,HITAM)
             kulit(585,702,66,22); g.elips(585+X,702,20,20,'#7B2430',13)
             g.garis([(438+X,506),(556+X,520)],30,goyang=0); g.garis([(624+X,520),(744+X,506)],30,goyang=0)
+        if nama in('sedih','meringis'):
+            for q in(((432,520),(498,548),(560,574)),((750,520),(684,548),(622,574))): g.garis([(a+X,b) for a,b in q],42,'#F1C283',goyang=0)
+            if nama=='meringis':
+                for x in(505,674): kulit(x,607,41,37)
+                g.garis([(470+X,588),(530+X,606),(472+X,624)],16,goyang=0,lurus=True); g.garis([(709+X,588),(649+X,606),(707+X,624)],16,goyang=0,lurus=True); kulit(585,702,66,22); g.garis([(540+X,704),(562+X,694),(585+X,706),(608+X,694),(630+X,704)],14,goyang=0)
+            g.garis([(446+X,548),(552+X,512)],28,goyang=0); g.garis([(628+X,512),(734+X,548)],28,goyang=0)
         z.alpha_composite(g.pil()); return z
     kc=lambda z:pra(z.resize((round((LB+60)*S),round((TG+60)*S)),Image.LANCZOS)); L_=Image.new('RGBA',(LB+60,TG+60),(0,0,0,0)); L_.alpha_composite(lt.pil(),(30,0)); L_.alpha_composite(o[3])
-    return [kc(o[0]),kc(o[1]),kc(o[2]),kc(L_)],{n:kc(raut(n)) for n in('biasa','kedip','lebar')}
+    return [kc(o[0]),kc(o[1]),kc(o[2]),kc(L_)],{n:kc(raut(n)) for n in('biasa','kedip','lebar','sedih','meringis')}
 D_=None; DX,DY=(30+597)*S,1462*S
 def depan(t,raut='biasa',langkah=None,angin=.5,pensil=True,miring=0.):
     global D_

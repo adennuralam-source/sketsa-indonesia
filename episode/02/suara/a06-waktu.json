@@ -1,0 +1,51 @@
+[
+{
+"kalimat": "Siang itu, Bu Tum menimbang beras. Pas satu kilo, katanya.",
+"mulai": 0.4,
+"selesai": 5.19,
+"cocok": 0.99,
+"terdengar": "Siang itu butum menimbang beras pas 1 kilo katanya."
+},
+{
+"kalimat": "Seméru melukisnya. Dan di kanvas, ada yang merah.",
+"mulai": 5.59,
+"selesai": 9.1,
+"cocok": 1.0,
+"terdengar": "Semeru melukisnya, dan di kanvas ada yang merah."
+},
+{
+"kalimat": "Jempol Bu Tum. Ikut menekan timbangan.",
+"mulai": 9.8,
+"selesai": 13.06,
+"cocok": 0.99,
+"terdengar": "Jempol Butum, ikut menekan timbangan."
+},
+{
+"kalimat": "Itu jempolnya capek, kata Bu Tum.",
+"mulai": 13.86,
+"selesai": 16.16,
+"cocok": 0.98,
+"terdengar": "Itu jempolnya capek kata butum."
+},
+{
+"kalimat": "Lalu dia buru-buru mencatat utang makan Seméru. Empat puluh tiga ribu.",
+"mulai": 16.76,
+"selesai": 22.33,
+"cocok": 0.85,
+"terdengar": "Lalu dia buru-buru mencatat utang makan semeru, 43 ribu."
+},
+{
+"kalimat": "Semua orang ketawa. Kecuali Pak Mitro.",
+"mulai": 22.93,
+"selesai": 25.68,
+"cocok": 1.0,
+"terdengar": "Semua orang ketawa kecuali Pak Mitro."
+},
+{
+"kalimat": "Dia melihat jempol itu, lama sekali.",
+"mulai": 26.08,
+"selesai": 28.66,
+"cocok": 1.0,
+"terdengar": "Dia melihat jempol itu lama sekali."
+}
+]

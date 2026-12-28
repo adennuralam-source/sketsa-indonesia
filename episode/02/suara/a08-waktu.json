@@ -1,0 +1,37 @@
+[
+{
+"kalimat": "Pak Mitro buru-buru menutup kanvas itu.",
+"mulai": 0.3,
+"selesai": 2.95,
+"cocok": 0.95,
+"terdengar": "Pak Mitro buru-buru menutupkan fas itu."
+},
+{
+"kalimat": "Jangan ditunjukkan ke siapa-siapa, katanya.",
+"mulai": 3.3,
+"selesai": 6.35,
+"cocok": 0.99,
+"terdengar": "Jangan ditunjukkan kesiapa-siapa katanya."
+},
+{
+"kalimat": "Dulu ada tetangganya yang protes. Besoknya, utangnya jadi dua kali lipat.",
+"mulai": 6.75,
+"selesai": 12.48,
+"cocok": 0.99,
+"terdengar": "Dulu ada tetangganya yang protest, besoknya utangnya jadi dua kali lipat."
+},
+{
+"kalimat": "Di sini semua orang tahu. Dan semua orang diam.",
+"mulai": 13.08,
+"selesai": 16.72,
+"cocok": 0.99,
+"terdengar": "Disini semua orang tahu dan semua orang diam."
+},
+{
+"kalimat": "Seméru nggak menjawab. Dia cuma mengangkat karung terakhir Pak Mitro, ke atas truk.",
+"mulai": 17.32,
+"selesai": 23.34,
+"cocok": 0.99,
+"terdengar": "Semeru gak menjawab. Dia cuma mengangkat karung terakhir Pak Mitro ke atas truk."
+}
+]

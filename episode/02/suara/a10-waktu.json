@@ -1,0 +1,30 @@
+[
+{
+"kalimat": "Seméru maju. Dia tenang saja. Dia nggak punya utang ke siapa-siapa.",
+"mulai": 0.4,
+"selesai": 5.63,
+"cocok": 0.98,
+"terdengar": "Semeru maju, dia tenang saja. Dia enggak punya utang ke siapa-siapa."
+},
+{
+"kalimat": "Juragan tersenyum. Utang makan, katanya. Empat puluh tiga ribu.",
+"mulai": 6.33,
+"selesai": 11.42,
+"cocok": 1.0,
+"terdengar": "Juragan tersenyum, utang makan katanya, \"Empat puluh tiga ribu.\""
+},
+{
+"kalimat": "Lututnya menghantam lantai! Pénsilnya jadi seberat pohon!",
+"mulai": 13.42,
+"selesai": 17.39,
+"cocok": 1.0,
+"terdengar": "Lututnya menghantam lantai, pensilnya jadi seberat pohon."
+},
+{
+"kalimat": "Kecil atau besar, kata Juragan, utang bikin orang berlutut.",
+"mulai": 18.09,
+"selesai": 22.43,
+"cocok": 1.0,
+"terdengar": "\"Kecil atau besar,\" kata Juragan, \"utang bikin orang berlutut.\""
+}
+]

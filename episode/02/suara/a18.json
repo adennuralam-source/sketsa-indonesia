@@ -1,0 +1,25 @@
+{
+"awal": 0.5,
+"baris": [
+[
+"Juragan memukul! Tapi kali ini, Seméru cuma mengangkat pénsilnya!",
+"tarung",
+1.0
+],
+[
+"Sekali! Dua kali! Tiga kali!",
+"tarung",
+1.2
+],
+[
+"Nggak ada yang terasa berat. Seméru sudah nggak punya utang.",
+"tenang",
+0.9
+],
+[
+"Tapi satu orang nggak cukup buat mengangkat timbangan itu.",
+"tenang",
+1.4
+]
+]
+}

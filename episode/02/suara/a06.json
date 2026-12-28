@@ -1,0 +1,40 @@
+{
+"awal": 0.4,
+"baris": [
+[
+"Siang itu, Bu Tum menimbang beras. Pas satu kilo, katanya.",
+"tenang",
+0.4
+],
+[
+"Seméru melukisnya. Dan di kanvas, ada yang merah.",
+"tenang",
+0.7
+],
+[
+"Jempol Bu Tum. Ikut menekan timbangan.",
+"tenang",
+0.8
+],
+[
+"Itu jempolnya capek, kata Bu Tum.",
+"tenang",
+0.6
+],
+[
+"Lalu dia buru-buru mencatat utang makan Seméru. Empat puluh tiga ribu.",
+"tenang",
+0.6
+],
+[
+"Semua orang ketawa. Kecuali Pak Mitro.",
+"tenang",
+0.4
+],
+[
+"Dia melihat jempol itu, lama sekali.",
+"sedih",
+1.0
+]
+]
+}

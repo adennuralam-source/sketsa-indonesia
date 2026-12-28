@@ -1,0 +1,30 @@
+[
+{
+"kalimat": "Jurus Gambar Ulang!",
+"mulai": 1.8,
+"selesai": 3.17,
+"cocok": 1.0,
+"terdengar": "Jurus gambar ulang."
+},
+{
+"kalimat": "Lumbung Desa!",
+"mulai": 3.77,
+"selesai": 4.64,
+"cocok": 1.0,
+"terdengar": "Lumbung Desa"
+},
+{
+"kalimat": "Tiang tua itu masih berdiri, di tengah gudang! Dan dari tiang itu, seluruh lumbungnya tumbuh lagi!",
+"mulai": 6.24,
+"selesai": 12.83,
+"cocok": 1.0,
+"terdengar": "Tiang tua itu masih berdiri di tengah gudang dan dari tiang itu seluruh lumbungnya tumbuh lagi."
+},
+{
+"kalimat": "Dindingnya! Tangganya! Atapnya menembus atap gudang!",
+"mulai": 13.43,
+"selesai": 17.49,
+"cocok": 1.0,
+"terdengar": "Dindingnya, tangganya, atapnya menembus atap gudang."
+}
+]

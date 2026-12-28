@@ -1,0 +1,44 @@
+[
+{
+"kalimat": "Namanya Seméru. Pénsilnya cuma bisa menggambar yang benar.",
+"mulai": 0.5,
+"selesai": 4.9,
+"cocok": 1.0,
+"terdengar": "Namanya Semeru, pensilnya cuma bisa menggambar yang benar."
+},
+{
+"kalimat": "Yang disembunyikan, muncul merah.",
+"mulai": 5.2,
+"selesai": 7.23,
+"cocok": 1.0,
+"terdengar": "yang disembunyikan muncul merah."
+},
+{
+"kalimat": "Dan pénsil itu bilang, desanya nggak hilang sendiri.",
+"mulai": 7.73,
+"selesai": 11.44,
+"cocok": 1.0,
+"terdengar": "Dan pensil itu bilang, desanya nggak hilang sendiri."
+},
+{
+"kalimat": "Ada izinnya. Lima orang yang tanda tangan.",
+"mulai": 11.79,
+"selesai": 14.66,
+"cocok": 0.94,
+"terdengar": "Ada izinnya 5 orang yang tanda tangan."
+},
+{
+"kalimat": "Satu sudah ketemu. Tinggal empat.",
+"mulai": 15.11,
+"selesai": 17.57,
+"cocok": 1.0,
+"terdengar": "Satu sudah ketemu, tinggal empat."
+},
+{
+"kalimat": "Yang kedua, capnya gambar timbangan.",
+"mulai": 18.02,
+"selesai": 20.13,
+"cocok": 1.0,
+"terdengar": "Yang kedua, capnya gambar timbangan."
+}
+]

@@ -1,0 +1,44 @@
+[
+{
+"kalimat": "Semua padi yang pernah dicuri, turun seperti hujan! Ke satu sisi timbangan!",
+"mulai": 0.4,
+"selesai": 5.88,
+"cocok": 1.0,
+"terdengar": "Semua padi yang pernah dicuri turun seperti hujan ke satu sisi timbangan."
+},
+{
+"kalimat": "Juragan menelan semua batunya! Timbangannya turun lagi, ke sisinya!",
+"mulai": 7.48,
+"selesai": 12.23,
+"cocok": 1.0,
+"terdengar": "Juragan menelan semua batunya. Timbangannya turun lagi ke sisi nya."
+},
+{
+"kalimat": "Lalu Pak Mitro berdiri.",
+"mulai": 13.63,
+"selesai": 14.99,
+"cocok": 1.0,
+"terdengar": "Lalu Pak Mitro berdiri."
+},
+{
+"kalimat": "Dia mengangkat satu karung, dan menaruhnya di seberang. Lalu tetangganya. Lalu semua orang.",
+"mulai": 15.49,
+"selesai": 22.39,
+"cocok": 0.99,
+"terdengar": "dia mengangkat satu karung dan menaruhnya diseberang, lalu tetangganya, lalu semua orang."
+},
+{
+"kalimat": "Timbangannya terjungkit! Juragan terlempar menembus atap!",
+"mulai": 23.59,
+"selesai": 27.48,
+"cocok": 1.0,
+"terdengar": "Timbangannya terjungkit, juragan terlempar menembus atap."
+},
+{
+"kalimat": "Satu gudang! Tiga gudang! Tujuh gudang!",
+"mulai": 28.28,
+"selesai": 31.56,
+"cocok": 1.0,
+"terdengar": "Satu Gudang, tiga Gudang, tujuh Gudang"
+}
+]

@@ -1,0 +1,72 @@
+[
+{
+"kalimat": "Seméru datang menumpang truk warung. Sopirnya Bu Tum.",
+"mulai": 0.4,
+"selesai": 4.56,
+"cocok": 0.99,
+"terdengar": "Semeru datang menumpang truk warung. Sopirnya butum."
+},
+{
+"kalimat": "Di topinya, ada Coret. Coretan krayon yang hidup.",
+"mulai": 4.91,
+"selesai": 8.17,
+"cocok": 0.98,
+"terdengar": "Di topinya ada coret, koretan krayon yang hidup."
+},
+{
+"kalimat": "Semua orang di sana lagi panen. Tapi nggak ada yang ketawa.",
+"mulai": 8.67,
+"selesai": 13.34,
+"cocok": 1.0,
+"terdengar": "Semua orang di sana lagi panen, tapi nggak ada yang ketawa."
+},
+{
+"kalimat": "Tiga tahun lalu, Pak Mitro pinjam dua juta, buat beli bibit.",
+"mulai": 13.84,
+"selesai": 18.19,
+"cocok": 0.96,
+"terdengar": "Tiga tahun lalu Pak Mitro pinjam 2 juta buat beli bibit."
+},
+{
+"kalimat": "Tiap panen, dia bayar. Tiap panen, utangnya malah naik.",
+"mulai": 18.54,
+"selesai": 22.64,
+"cocok": 0.99,
+"terdengar": "Tia panen dia bayar, tiap panen utangnya malah naik."
+},
+{
+"kalimat": "Dua juta. Lima juta. Sebelas juta.",
+"mulai": 23.04,
+"selesai": 26.15,
+"cocok": 0.65,
+"terdengar": "2 juta, 5 juta, 11 juta."
+},
+{
+"kalimat": "Kata yang menimbang, padinya selalu kurang.",
+"mulai": 26.6,
+"selesai": 29.28,
+"cocok": 1.0,
+"terdengar": "Kata yang menimbang padinya selalu kurang."
+},
+{
+"kalimat": "Dulu, di sini ada lumbung desa.",
+"mulai": 29.88,
+"selesai": 31.68,
+"cocok": 1.0,
+"terdengar": "Dulu, di sini ada lumbung desa."
+},
+{
+"kalimat": "Yang punya lebih, menaruh. Yang lapar, boleh ambil.",
+"mulai": 31.98,
+"selesai": 35.27,
+"cocok": 1.0,
+"terdengar": "yang punya lebih menaruh, yang lapar boleh ambil."
+},
+{
+"kalimat": "Sekarang tinggal satu tiangnya, di dalam gudang orang.",
+"mulai": 35.62,
+"selesai": 39.67,
+"cocok": 1.0,
+"terdengar": "Sekarang tinggal satu tiangnya di dalam gudang orang."
+}
+]

@@ -1,0 +1,30 @@
+[
+{
+"kalimat": "Juragan memukul! Tapi kali ini, Seméru cuma mengangkat pénsilnya!",
+"mulai": 0.5,
+"selesai": 5.27,
+"cocok": 1.0,
+"terdengar": "Juragan memukul, tapi kali ini, semeru cuma mengangkat pensilnya."
+},
+{
+"kalimat": "Sekali! Dua kali! Tiga kali!",
+"mulai": 6.27,
+"selesai": 8.2,
+"cocok": 1.0,
+"terdengar": "Sekali, dua kali, tiga kali."
+},
+{
+"kalimat": "Nggak ada yang terasa berat. Seméru sudah nggak punya utang.",
+"mulai": 9.4,
+"selesai": 14.05,
+"cocok": 1.0,
+"terdengar": "Nggak ada yang terasa berat, semeru sudah nggak punya utang."
+},
+{
+"kalimat": "Tapi satu orang nggak cukup buat mengangkat timbangan itu.",
+"mulai": 14.95,
+"selesai": 18.84,
+"cocok": 1.0,
+"terdengar": "Tapi satu orang nggak cukup buat mengangkat timbangan itu."
+}
+]

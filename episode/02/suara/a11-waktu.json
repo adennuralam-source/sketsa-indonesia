@@ -1,0 +1,44 @@
+[
+{
+"kalimat": "Juragan menelan batu timbangannya! Satu! Dua! Tiga!",
+"mulai": 0.6,
+"selesai": 5.37,
+"cocok": 1.0,
+"terdengar": "Juragan menelan batu timbangannya. Satu, dua, tiga."
+},
+{
+"kalimat": "Badannya membesar, sampai menyentuh atap!",
+"mulai": 5.87,
+"selesai": 8.12,
+"cocok": 1.0,
+"terdengar": "Badannya membesar sampai menyentuh atap."
+},
+{
+"kalimat": "Dia melompat! Lalu jatuh, seperti gunung!",
+"mulai": 9.72,
+"selesai": 12.38,
+"cocok": 1.0,
+"terdengar": "Dia melompat, lalu jatuh seperti gunung."
+},
+{
+"kalimat": "Seméru menangkis dengan batang pénsil!",
+"mulai": 14.38,
+"selesai": 16.31,
+"cocok": 1.0,
+"terdengar": "Semeru menangkis dengan batang pensil."
+},
+{
+"kalimat": "Lantainya pecah! Kakinya tertanam sampai lutut!",
+"mulai": 16.81,
+"selesai": 20.04,
+"cocok": 1.0,
+"terdengar": "Lantainya pecah, kakinya tertanam sampai lutut."
+},
+{
+"kalimat": "Pukulan kedua! Dia terlempar, menembus tiga tumpuk karung!",
+"mulai": 22.54,
+"selesai": 26.53,
+"cocok": 1.0,
+"terdengar": "Pukulan kedua, dia terlempar menembus tiga tumpuk karung."
+}
+]

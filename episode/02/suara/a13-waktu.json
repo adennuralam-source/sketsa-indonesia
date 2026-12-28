@@ -1,0 +1,51 @@
+[
+{
+"kalimat": "Lalu Coret melompat turun. Dia berubah jadi panah, dan menunjuk batu di tangan Juragan.",
+"mulai": 0.4,
+"selesai": 6.84,
+"cocok": 1.0,
+"terdengar": "Lalu Coret melompat turun, dia berubah jadi panah dan menunjuk batu di tangan juragan."
+},
+{
+"kalimat": "Seméru masih bisa menggerakkan satu jari. Cukup, buat menggambar satu batu.",
+"mulai": 7.44,
+"selesai": 13.01,
+"cocok": 0.99,
+"terdengar": "Semeru masih bisa menggerakan satu jari, cukup buat menggambar satu batu."
+},
+{
+"kalimat": "Merah. Tulisannya sepuluh kilo. Beratnya lima belas.",
+"mulai": 13.91,
+"selesai": 18.2,
+"cocok": 0.75,
+"terdengar": "Merah, tulisannya 10 kilo, beratnya 15."
+},
+{
+"kalimat": "Ada besi yang disembunyikan di dalamnya.",
+"mulai": 18.7,
+"selesai": 21.47,
+"cocok": 1.0,
+"terdengar": "Ada besi yang disembunyikan di dalamnya."
+},
+{
+"kalimat": "Timbangannya bohong, dari awal. Padi Pak Mitro nggak pernah kurang.",
+"mulai": 21.87,
+"selesai": 26.94,
+"cocok": 0.98,
+"terdengar": "Timbangannya bohong dari awal, \"Padi Pak Mitrong gak pernah kurang.\""
+},
+{
+"kalimat": "Dan dari pintu, Bu Tum berteriak!",
+"mulai": 27.84,
+"selesai": 29.6,
+"cocok": 0.98,
+"terdengar": "Dan dari pintu butum bertriak."
+},
+{
+"kalimat": "Woi! Utang makan lo, gue anggap lunas!",
+"mulai": 29.95,
+"selesai": 32.56,
+"cocok": 1.0,
+"terdengar": "\"Woi, utang makan lo, gue anggap lunas.\""
+}
+]

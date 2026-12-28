@@ -1,0 +1,65 @@
+[
+{
+"kalimat": "Lumbungnya pudar jadi debu emas. Tapi padinya tetap di sana.",
+"mulai": 1.0,
+"selesai": 5.9,
+"cocok": 1.0,
+"terdengar": "Lumbungnya pudar jadi debu emas, tapi padinya tetap di sana."
+},
+{
+"kalimat": "Kali ini, nggak ada yang menimbang.",
+"mulai": 6.3,
+"selesai": 8.37,
+"cocok": 0.97,
+"terdengar": "Kali ini, gak ada yang menimbang."
+},
+{
+"kalimat": "Di laci Juragan, ada satu catatan tua. Modal buat tambang. Telaga Bening.",
+"mulai": 9.27,
+"selesai": 15.51,
+"cocok": 0.98,
+"terdengar": "Dilaci Juragan, ada satu catatan tua, modal buat tambang, pelaga bening."
+},
+{
+"kalimat": "Itu desanya Seméru.",
+"mulai": 16.31,
+"selesai": 17.66,
+"cocok": 1.0,
+"terdengar": "Itu desanya Semeru."
+},
+{
+"kalimat": "Jadi desanya dihapus, pakai uang dari padi orang-orang ini.",
+"mulai": 18.26,
+"selesai": 23.03,
+"cocok": 1.0,
+"terdengar": "Jadi desanya dihapus pakai uang dari padi orang-orang ini."
+},
+{
+"kalimat": "Di bawahnya, ada tanda tangan. Nama si Juragan.",
+"mulai": 23.83,
+"selesai": 27.64,
+"cocok": 0.97,
+"terdengar": "Di bawahnya ada tanda tangan namas Ijuragan."
+},
+{
+"kalimat": "Dua ketemu. Tinggal tiga.",
+"mulai": 28.04,
+"selesai": 30.02,
+"cocok": 1.0,
+"terdengar": "Dua ketemu, tinggal tiga."
+},
+{
+"kalimat": "Bu Tum ikut membaca kertas itu. Tangannya gemetar.",
+"mulai": 30.92,
+"selesai": 34.81,
+"cocok": 0.99,
+"terdengar": "Butum ikut membaca kertas itu tangannya gemetar."
+},
+{
+"kalimat": "Jempolnya capek, katanya.",
+"mulai": 35.31,
+"selesai": 36.83,
+"cocok": 1.0,
+"terdengar": "Jempolnya capek katanya."
+}
+]

@@ -1,0 +1,51 @@
+[
+{
+"kalimat": "Jam lima kurang sepuluh. Gudang itu lebih tinggi dari pohon kelapa.",
+"mulai": 0.8,
+"selesai": 5.97,
+"cocok": 0.89,
+"terdengar": "Jam 5 kurang 10, gudang itu lebih tinggi dari pohon kelapa."
+},
+{
+"kalimat": "Isinya, padi semua orang.",
+"mulai": 6.32,
+"selesai": 7.82,
+"cocok": 1.0,
+"terdengar": "Isinya padi semua orang."
+},
+{
+"kalimat": "Namanya Juragan Timbang. Ilmunya cuma satu.",
+"mulai": 8.52,
+"selesai": 12.09,
+"cocok": 1.0,
+"terdengar": "Namanya Juragan Timbang, ilmunya cuma satu."
+},
+{
+"kalimat": "Tiap rupiah utang, jadi beban di badan.",
+"mulai": 12.44,
+"selesai": 14.82,
+"cocok": 1.0,
+"terdengar": "tiap rupiah utang jadi beban di badan."
+},
+{
+"kalimat": "Pak Mitro menaruh karung terakhirnya. Kurang, kata Juragan.",
+"mulai": 15.52,
+"selesai": 19.82,
+"cocok": 1.0,
+"terdengar": "Pak Mitro menaruh karung terakhirnya. Kurang kata juragan."
+},
+{
+"kalimat": "Lalu dia menjentikkan jarinya. Dan sebelas juta itu turun, sekaligus.",
+"mulai": 20.42,
+"selesai": 25.98,
+"cocok": 0.92,
+"terdengar": "Lalu dia menjentikan jarinya dan 11 juta itu turun sekaligus."
+},
+{
+"kalimat": "Pak Mitro rata dengan lantai.",
+"mulai": 28.18,
+"selesai": 29.95,
+"cocok": 1.0,
+"terdengar": "Pak Mitrorata dengan lantai."
+}
+]

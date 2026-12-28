@@ -1,0 +1,23 @@
+[
+{
+"kalimat": "Jam lima lewat. Sawah itu masih punya Pak Mitro.",
+"mulai": 0.8,
+"selesai": 4.68,
+"cocok": 0.94,
+"terdengar": "Jam 5 lewat, sawah itu masih punya Pak Mitro."
+},
+{
+"kalimat": "Seméru melukisnya sekali lagi, di depan panennya.",
+"mulai": 5.88,
+"selesai": 9.39,
+"cocok": 0.99,
+"terdengar": "Semeru melukisnya sekali lagi di depan panenya."
+},
+{
+"kalimat": "Kali ini, nggak ada yang merah.",
+"mulai": 10.79,
+"selesai": 12.79,
+"cocok": 0.96,
+"terdengar": "Kali ini, gak ada yang merah."
+}
+]
