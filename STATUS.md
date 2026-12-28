@@ -2,19 +2,33 @@
 
 Terakhir diperbarui: 28 Desember 2026.
 
-**Posisi:** konsep versi 2 selesai ditulis. Menunggu persetujuan Aden sebelum ada yang digambar.
+**Posisi:** klip 1 dan 2 Episode 1 jadi (total 49 detik). Berikutnya klip 3.
 
 ## Urutan berikutnya
 
 | No | Pekerjaan | Status |
 | --- | --- | --- |
-| 1 | Aden menyetujui naskah Episode 1, `aset/CONTOH-GAYA.jpg`, dan `aset/LEMBAR-CORET.jpg` | Menunggu |
-| 2 | Bank pose Semeru baru, 16 pose per potongan badan | Belum |
-| 3 | Mesin 2D yang membaca data JSON | Belum. Alat gambarnya sudah ada (`kode/goresan.py`), tapi baru bisa membuat gambar diam |
-| 4 | Narasi Episode 1 direkam final | Belum. Versi kasarnya di `episode/01/suara/`, sekali ambil dan belum dicek ucapannya |
-| 5 | Klip 1 sampai 16 | Belum |
+| 1 | Klip 1 "Desa yang dihapus", 16 detik | Jadi |
+| 2 | Klip 2 "Garis merah", 33 detik | Jadi |
+| 3 | Klip 3 sampai 5 | Belum. Butuh MP4 adegan 2 sampai 5 lama dari Aden (lihat di bawah) |
+| 4 | Narasi final per klip | Klip 1 dan 2 jadi (`episode/01/suara/klip-01.wav`, `klip-02.wav`). Klip lain masih versi kasar |
+| 5 | Klip 6 sampai 16 | Belum |
 | 6 | Sambung, thumbnail, deskripsi | Belum |
 | 7 | Konteks 13 detik, dipakai mulai Episode 2 | Tiga gambarnya jadi. Belum digerakkan |
+
+## Cara mengulang satu klip
+
+`python3 kode/sambung.py 2 Ep01-Klip-02-Garis-Merah` merender gambar, membuat bunyi, dan menyambungnya ke folder `hasil/`. MP4 yang sudah jadi disimpan di Releases, rilis `episode-01`.
+
+| Berkas | Isinya |
+| --- | --- |
+| `kode/semeru.py` | Semeru tampak depan (biasa, kedip, kaget) dan tampak belakang (diam, jalan) |
+| `kode/danau.py` | Pemandangan 3D danau, versi hidup dan versi berkarat |
+| `kode/bunyi.py` | Alat musik, bunyi, dan campuran suara |
+| `kode/rekam_final.py` | Rekam narasi berkali-kali, pilih yang ucapannya paling jelas |
+| `episode/01/klip/` | Gambar dan bunyi tiap klip |
+
+Pelajaran: bunyi keras jangan jatuh di kata penting. Cek ucapan dilakukan di campuran akhir, bukan cuma di rekaman bersihnya.
 
 ## Nasib Episode 1 versi lama
 
@@ -42,6 +56,5 @@ Isi `Paket-14-20-A` sampai `D` sudah ada di `arsip/v1/`, jadi nggak perlu diungg
 
 ## Menunggu keputusan Aden
 
-1. Naskah Episode 1 versi 8 menit: setuju, atau ada yang diubah?
-2. Garis putus di jubah menyambung satu ruas tiap tanda tangan ketemu: pakai atau nggak?
-3. Kapan rahasia Bu Tum dibuka?
+1. Garis putus di jubah menyambung satu ruas tiap tanda tangan ketemu: pakai atau nggak?
+2. Kapan rahasia Bu Tum dibuka?

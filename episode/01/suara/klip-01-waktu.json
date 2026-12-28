@@ -1,0 +1,37 @@
+[
+{
+"kalimat": "Ini desa paling indah yang pernah ada.",
+"mulai": 1.1,
+"selesai": 3.32,
+"cocok": 1.0,
+"terdengar": "Ini desa paling indah yang pernah ada."
+},
+{
+"kalimat": "Dua belas tahun lalu, desa ini dihapus dari peta.",
+"mulai": 3.77,
+"selesai": 7.48,
+"cocok": 0.87,
+"terdengar": "12 tahun lalu, desa ini dihapus dari peta."
+},
+{
+"kalimat": "Rumahnya. Orangnya. Sampai namanya.",
+"mulai": 7.83,
+"selesai": 10.87,
+"cocok": 1.0,
+"terdengar": "Rumahnya, orangnya, sampai namanya."
+},
+{
+"kalimat": "Yang selamat cuma satu anak.",
+"mulai": 11.82,
+"selesai": 13.67,
+"cocok": 1.0,
+"terdengar": "yang selamat cuma satu anak."
+},
+{
+"kalimat": "Hari ini, dia pulang.",
+"mulai": 14.07,
+"selesai": 15.31,
+"cocok": 1.0,
+"terdengar": "Hari ini dia pulang."
+}
+]

@@ -1,0 +1,58 @@
+[
+{
+"kalimat": "Namanya Seméru.",
+"mulai": 0.35,
+"selesai": 1.45,
+"cocok": 1.0,
+"terdengar": "Nama Nyesemeru."
+},
+{
+"kalimat": "Pénsilnya setinggi badan, dan cuma bisa menggambar yang benar.",
+"mulai": 1.7,
+"selesai": 6.1,
+"cocok": 0.98,
+"terdengar": "pansilnya setinggi badan dan cuma bisa menggambar yang benar."
+},
+{
+"kalimat": "Apa pun yang disembunyikan di suatu tempat, akan muncul merah.",
+"mulai": 6.4,
+"selesai": 10.82,
+"cocok": 0.99,
+"terdengar": "Apapun yang disembunyikan di suatu tempat akan muncul merah."
+},
+{
+"kalimat": "Tiap tahun dia pulang, dan melukis danaunya. Cuma danaunya.",
+"mulai": 11.27,
+"selesai": 15.68,
+"cocok": 1.0,
+"terdengar": "tiap tahun dia pulang dan melukis danaunya, cuma danaunya."
+},
+{
+"kalimat": "Hari ini, untuk pertama kali, dia melukis gunungnya juga.",
+"mulai": 16.08,
+"selesai": 20.3,
+"cocok": 1.0,
+"terdengar": "Hari ini, untuk pertama kali, dia melukis gunungnya juga."
+},
+{
+"kalimat": "Dan gunungnya merah.",
+"mulai": 21.0,
+"selesai": 22.21,
+"cocok": 1.0,
+"terdengar": "dan gunungnya merah."
+},
+{
+"kalimat": "Garisnya naik ke lereng, lalu berhenti di makam keluarganya.",
+"mulai": 22.76,
+"selesai": 27.31,
+"cocok": 0.98,
+"terdengar": "Garisnya naik ke lering, lalu berhenti di makam keluarganya."
+},
+{
+"kalimat": "Ada yang disembunyikan di sana. Dan malam ini, Seméru mau tahu apa.",
+"mulai": 27.76,
+"selesai": 32.77,
+"cocok": 1.0,
+"terdengar": "Ada yang disembunyikan di sana, dan malam ini, Semeru mau tahu apa."
+}
+]
