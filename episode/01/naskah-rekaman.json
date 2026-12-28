@@ -1,0 +1,411 @@
+{
+"nama": "episode01",
+"awal": 0.4,
+"baris": [
+[
+"Ini desa paling indah yang pernah ada.",
+"tenang",
+0.35
+],
+[
+"Dua belas tahun lalu, desa ini dihapus dari peta.",
+"sedih",
+0.35
+],
+[
+"Rumahnya. Orangnya. Sampai namanya.",
+"sedih",
+0.5
+],
+[
+"Yang selamat cuma satu anak.",
+"sedih",
+0.35
+],
+[
+"Hari ini, dia pulang.",
+"tenang",
+0.9
+],
+[
+"Namanya Seméru. Pénsilnya setinggi badan, dan cuma bisa menggambar yang benar.",
+"tenang",
+0.3
+],
+[
+"Apa pun yang disembunyikan di suatu tempat, akan muncul merah.",
+"tenang",
+0.4
+],
+[
+"Tiap tahun dia pulang, dan melukis danaunya. Cuma danaunya.",
+"tenang",
+0.35
+],
+[
+"Hari ini, untuk pertama kali, dia melukis gunungnya juga.",
+"tenang",
+0.5
+],
+[
+"Dan gunungnya merah.",
+"sedih",
+0.5
+],
+[
+"Garisnya naik ke lereng, lalu berhenti di makam keluarganya.",
+"tenang",
+0.35
+],
+[
+"Ada yang disembunyikan di sana. Dan malam ini, Seméru mau tahu apa.",
+"tenang",
+0.8
+],
+[
+"Danau yang nggak pernah jernih lagi.",
+"tenang",
+1.2
+],
+[
+"Waktu umurnya tujuh, Seméru menggambar semuanya. Dinding. Karung beras. Sampai punggung bapaknya yang lagi tidur.",
+"tenang",
+0.35
+],
+[
+"Ibunya menganyam topi. Kebesaran. Katanya, nanti juga muat.",
+"tenang",
+0.35
+],
+[
+"Tiap sore, ibunya memanggil makan. Suaranya sampai ke seberang danau.",
+"tenang",
+0.35
+],
+[
+"Adiknya umur empat, mencoreti semua buku gambarnya. Nggak ada satu halaman pun yang Seméru buang.",
+"tenang",
+0.35
+],
+[
+"Di belakang rumah, ada hutan jati. Embah Karso yang jaga, dan hafal tiap pohonnya.",
+"tenang",
+0.9
+],
+[
+"Lalu datang tiga malam.",
+"sedih",
+0.5
+],
+[
+"Malam pertama, kebakaran melahap hutan jatinya. Nggak ada yang tahu siapa yang membakar.",
+"sedih",
+0.35
+],
+[
+"Malam kedua, hujan. Lereng yang sudah gundul minum air sampai kenyang.",
+"sedih",
+0.35
+],
+[
+"Malam ketiga, gunungnya turun.",
+"sedih",
+0.6
+],
+[
+"Embah Karso membungkus Seméru dengan karung beras, lalu mengangkatnya ke dahan paling tinggi.",
+"sedih",
+0.35
+],
+[
+"Pegang yang kuat, katanya. Jangan lihat ke bawah.",
+"sedih",
+0.8
+],
+[
+"Dua hari kemudian, cuma satu pohon yang masih berdiri. Dan cuma satu anak.",
+"sedih",
+0.5
+],
+[
+"Kekaisaran bilang, gunungnya murka. Kasusnya ditutup.",
+"tenang",
+0.5
+],
+[
+"Karung itu sekarang jadi jubahnya. Dahan itu jadi pénsilnya.",
+"tenang",
+0.8
+],
+[
+"Di sini cuma ada satu orang yang masih jualan. Bu Tum. Warungnya di atas truk.",
+"tenang",
+0.35
+],
+[
+"Seméru melukis warungnya, buat bayar makan. Di kanvas, botol kecapnya merah.",
+"tenang",
+0.3
+],
+[
+"Semua pelanggan menoleh. Itu campur air, kata Bu Tum. Sedikit.",
+"tenang",
+0.7
+],
+[
+"Lalu Bu Tum melihat garis merah yang satunya. Yang naik ke lereng.",
+"tenang",
+0.4
+],
+[
+"Dia berhenti tertawa.",
+"sedih",
+0.5
+],
+[
+"Jangan ke atas, katanya. Besok pagi, lereng itu digali habis.",
+"tenang",
+0.35
+],
+[
+"Seméru sudah berdiri. Dia nggak sempat melihat tangan Bu Tum gemetar.",
+"tenang",
+0.9
+],
+[
+"Kata petugas, di atas cuma ada kabut dan tanah rawan.",
+"tenang",
+0.7
+],
+[
+"Di balik kabut, gunungnya bolong.",
+"sedih",
+0.6
+],
+[
+"Tambang raksasa. Lampunya menyala, truknya keluar masuk. Dua belas tahun, nggak pernah tidur.",
+"tenang",
+0.4
+],
+[
+"Hutannya bukan terbakar. Hutannya dibakar. Supaya truknya bisa lewat.",
+"sedih",
+0.6
+],
+[
+"Dan di bibir lubang itu, ada tiga nisan kayu. Bapaknya. Ibunya. Adiknya.",
+"sedih",
+0.4
+],
+[
+"Besok pagi, giliran mereka yang digali.",
+"sedih",
+0.9
+],
+[
+"Lalu ada suara besi diseret. Namanya Mandor Linggis.",
+"tenang",
+0.3
+],
+[
+"Ilmunya cuma satu. Apa pun yang dia tusuk, runtuh ke bawah. Batu. Rumah. Orang.",
+"tenang",
+0.4
+],
+[
+"Ini lahan kerja, katanya. Bukan kuburan. Linggisnya naik, tepat di atas nisan.",
+"tenang",
+0.5
+],
+[
+"Seméru menyibak jubahnya. Lalu dia mencabut pénsilnya.",
+"tenang",
+0.8
+],
+[
+"Pénsil ketemu linggis! Percikannya membelah kabut!",
+"tarung",
+0.3
+],
+[
+"Seméru menebas, sekali, dua kali, tiga kali!",
+"tarung",
+0.5
+],
+[
+"Mandor cuma tertawa. Dia nggak mengincar Seméru. Dia mengincar tanahnya!",
+"tarung",
+0.6
+],
+[
+"Lerengnya terbelah! Dan Seméru jatuh, tiga puluh meter, ke perut gunung!",
+"tarung",
+1.6
+],
+[
+"Gelap. Lalu atap guanya runtuh!",
+"tarung",
+0.35
+],
+[
+"Seméru menahannya dengan batang pénsil! Lututnya masuk ke batu!",
+"tarung",
+0.8
+],
+[
+"Mandor turun pelan-pelan. Di bawah sini cuma tanah, katanya. Nggak ada yang perlu diingat.",
+"sedih",
+0.7
+],
+[
+"Batang pénsilnya mulai retak! Tinggal satu jalan!",
+"tarung",
+0.4
+],
+[
+"Penghapusnya bisa menghilangkan apa saja. Tapi harganya, satu kenangan.",
+"tenang",
+0.6
+],
+[
+"Batunya hilang.",
+"sedih",
+0.9
+],
+[
+"Dan di kepalanya, ada yang ikut hilang. Suara ibunya, waktu memanggil dia makan.",
+"sedih",
+0.5
+],
+[
+"Mulutnya masih bergerak. Suaranya sudah nggak ada.",
+"sedih",
+1.4
+],
+[
+"Dia meraba dinding. Kasar. Itu bukan batu. Itu akar.",
+"sedih",
+0.4
+],
+[
+"Akar jati. Mati dua belas tahun, tapi masih di situ.",
+"sedih",
+0.5
+],
+[
+"Jadi desanya nggak pernah hilang. Cuma ditimbun.",
+"tenang",
+0.5
+],
+[
+"Dan pénsil ini bisa menggambar ulang apa pun yang pernah benar-benar ada.",
+"tenang",
+1.3
+],
+[
+"Jurus Gambar Ulang! Hutan Jati!",
+"jurus",
+0.7
+],
+[
+"Akarnya meledak dari batu! Sepuluh pohon! Lima puluh! Seratus!",
+"tarung",
+0.4
+],
+[
+"Hutan yang dibakar dua belas tahun lalu, berdiri lagi dalam tiga detik!",
+"tarung",
+0.6
+],
+[
+"Dan di pucuk paling tinggi, ada anak yang dulu disuruh jangan lihat ke bawah.",
+"tenang",
+0.5
+],
+[
+"Sekarang, dia lihat ke bawah!",
+"tarung",
+1.0
+],
+[
+"Benturan pertama! Kabut di seluruh lembah tersapu!",
+"tarung",
+0.4
+],
+[
+"Di bawah, satu pekerja mengenali hutan itu. Dia mematikan mesinnya. Lalu yang di sebelahnya. Lalu semuanya.",
+"tenang",
+0.7
+],
+[
+"Benturan kedua! Mandor menusuk ke bawah! Tapi di udara, nggak ada yang bisa dia runtuhkan!",
+"tarung",
+0.5
+],
+[
+"Benturan ketiga! Satu tebasan! Linggisnya patah!",
+"tarung",
+0.6
+],
+[
+"Hutan itu menutup mulut tambang rapat-rapat!",
+"tarung",
+1.4
+],
+[
+"Lalu garisnya putus, dan hutannya hilang lagi.",
+"sedih",
+0.5
+],
+[
+"Tapi lubangnya sudah tertimbun. Dan tiga nisan itu masih berdiri.",
+"tenang",
+0.6
+],
+[
+"Mandor lari. Kertasnya jatuh. Surat izin tambang.",
+"tenang",
+0.4
+],
+[
+"Jadi bencana itu, ada izinnya.",
+"sedih",
+0.6
+],
+[
+"Ada lima tanda tangan. Semuanya sudah digosok. Seméru mengarsirnya, dan satu nama muncul. Nama si Mandor.",
+"tenang",
+0.5
+],
+[
+"Satu ketemu. Tinggal empat.",
+"tenang",
+1.0
+],
+[
+"Malam itu, dia menulis nama pertama di bukunya. Embah Karso.",
+"tenang",
+0.4
+],
+[
+"Di halaman sebelahnya, ada coretan lama. Coretan itu berkedip.",
+"tenang",
+0.7
+],
+[
+"Seméru ikut berkedip.",
+"tenang",
+0.6
+],
+[
+"Lalu coretan itu melompat keluar, dan menunjuk tanda tangan yang kedua.",
+"tenang",
+0.4
+],
+[
+"Di sebelahnya ada cap. Gambar timbangan.",
+"tenang",
+2.5
+]
+]
+}

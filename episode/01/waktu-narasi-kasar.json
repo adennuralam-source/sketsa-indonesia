@@ -1,0 +1,569 @@
+[
+{
+"klip": 1,
+"kalimat": "Ini desa paling indah yang pernah ada.",
+"mode": "tenang",
+"mulai": 0.4,
+"selesai": 2.64
+},
+{
+"klip": 1,
+"kalimat": "Dua belas tahun lalu, desa ini dihapus dari peta.",
+"mode": "sedih",
+"mulai": 2.99,
+"selesai": 6.6
+},
+{
+"klip": 1,
+"kalimat": "Rumahnya. Orangnya. Sampai namanya.",
+"mode": "sedih",
+"mulai": 6.95,
+"selesai": 9.88
+},
+{
+"klip": 1,
+"kalimat": "Yang selamat cuma satu anak.",
+"mode": "sedih",
+"mulai": 10.38,
+"selesai": 12.11
+},
+{
+"klip": 1,
+"kalimat": "Hari ini, dia pulang.",
+"mode": "tenang",
+"mulai": 12.46,
+"selesai": 13.89
+},
+{
+"klip": 2,
+"kalimat": "Namanya Seméru. Pénsilnya setinggi badan, dan cuma bisa menggambar yang benar.",
+"mode": "tenang",
+"mulai": 14.79,
+"selesai": 20.86
+},
+{
+"klip": 2,
+"kalimat": "Apa pun yang disembunyikan di suatu tempat, akan muncul merah.",
+"mode": "tenang",
+"mulai": 21.16,
+"selesai": 25.46
+},
+{
+"klip": 2,
+"kalimat": "Tiap tahun dia pulang, dan melukis danaunya. Cuma danaunya.",
+"mode": "tenang",
+"mulai": 25.86,
+"selesai": 30.47
+},
+{
+"klip": 2,
+"kalimat": "Hari ini, untuk pertama kali, dia melukis gunungnya juga.",
+"mode": "tenang",
+"mulai": 30.82,
+"selesai": 34.85
+},
+{
+"klip": 2,
+"kalimat": "Dan gunungnya merah.",
+"mode": "sedih",
+"mulai": 35.35,
+"selesai": 36.6
+},
+{
+"klip": 2,
+"kalimat": "Garisnya naik ke lereng, lalu berhenti di makam keluarganya.",
+"mode": "tenang",
+"mulai": 37.1,
+"selesai": 41.42
+},
+{
+"klip": 2,
+"kalimat": "Ada yang disembunyikan di sana. Dan malam ini, Seméru mau tahu apa.",
+"mode": "tenang",
+"mulai": 41.77,
+"selesai": 46.72
+},
+{
+"klip": 3,
+"kalimat": "Danau yang nggak pernah jernih lagi.",
+"mode": "tenang",
+"mulai": 47.52,
+"selesai": 49.55
+},
+{
+"klip": 4,
+"kalimat": "Waktu umurnya tujuh, Seméru menggambar semuanya. Dinding. Karung beras. Sampai punggung bapaknya yang lagi tidur.",
+"mode": "tenang",
+"mulai": 50.75,
+"selesai": 59.98
+},
+{
+"klip": 4,
+"kalimat": "Ibunya menganyam topi. Kebesaran. Katanya, nanti juga muat.",
+"mode": "tenang",
+"mulai": 60.33,
+"selesai": 65.11
+},
+{
+"klip": 4,
+"kalimat": "Tiap sore, ibunya memanggil makan. Suaranya sampai ke seberang danau.",
+"mode": "tenang",
+"mulai": 65.46,
+"selesai": 70.81
+},
+{
+"klip": 4,
+"kalimat": "Adiknya umur empat, mencoreti semua buku gambarnya. Nggak ada satu halaman pun yang Seméru buang.",
+"mode": "tenang",
+"mulai": 71.16,
+"selesai": 78.72
+},
+{
+"klip": 4,
+"kalimat": "Di belakang rumah, ada hutan jati. Embah Karso yang jaga, dan hafal tiap pohonnya.",
+"mode": "tenang",
+"mulai": 79.07,
+"selesai": 85.16
+},
+{
+"klip": 5,
+"kalimat": "Lalu datang tiga malam.",
+"mode": "sedih",
+"mulai": 86.06,
+"selesai": 87.48
+},
+{
+"klip": 5,
+"kalimat": "Malam pertama, kebakaran melahap hutan jatinya. Nggak ada yang tahu siapa yang membakar.",
+"mode": "sedih",
+"mulai": 87.98,
+"selesai": 94.92
+},
+{
+"klip": 5,
+"kalimat": "Malam kedua, hujan. Lereng yang sudah gundul minum air sampai kenyang.",
+"mode": "sedih",
+"mulai": 95.27,
+"selesai": 100.85
+},
+{
+"klip": 5,
+"kalimat": "Malam ketiga, gunungnya turun.",
+"mode": "sedih",
+"mulai": 101.2,
+"selesai": 103.06
+},
+{
+"klip": 5,
+"kalimat": "Embah Karso membungkus Seméru dengan karung beras, lalu mengangkatnya ke dahan paling tinggi.",
+"mode": "sedih",
+"mulai": 103.66,
+"selesai": 110.58
+},
+{
+"klip": 5,
+"kalimat": "Pegang yang kuat, katanya. Jangan lihat ke bawah.",
+"mode": "sedih",
+"mulai": 110.93,
+"selesai": 114.32
+},
+{
+"klip": 5,
+"kalimat": "Dua hari kemudian, cuma satu pohon yang masih berdiri. Dan cuma satu anak.",
+"mode": "sedih",
+"mulai": 115.12,
+"selesai": 120.92
+},
+{
+"klip": 5,
+"kalimat": "Kekaisaran bilang, gunungnya murka. Kasusnya ditutup.",
+"mode": "tenang",
+"mulai": 121.42,
+"selesai": 125.63
+},
+{
+"klip": 5,
+"kalimat": "Karung itu sekarang jadi jubahnya. Dahan itu jadi pénsilnya.",
+"mode": "tenang",
+"mulai": 126.13,
+"selesai": 130.53
+},
+{
+"klip": 6,
+"kalimat": "Di sini cuma ada satu orang yang masih jualan. Bu Tum. Warungnya di atas truk.",
+"mode": "tenang",
+"mulai": 131.33,
+"selesai": 137.94
+},
+{
+"klip": 6,
+"kalimat": "Seméru melukis warungnya, buat bayar makan. Di kanvas, botol kecapnya merah.",
+"mode": "tenang",
+"mulai": 138.29,
+"selesai": 144.02
+},
+{
+"klip": 6,
+"kalimat": "Semua pelanggan menoleh. Itu campur air, kata Bu Tum. Sedikit.",
+"mode": "tenang",
+"mulai": 144.32,
+"selesai": 149.45
+},
+{
+"klip": 6,
+"kalimat": "Lalu Bu Tum melihat garis merah yang satunya. Yang naik ke lereng.",
+"mode": "tenang",
+"mulai": 150.15,
+"selesai": 154.74
+},
+{
+"klip": 6,
+"kalimat": "Dia berhenti tertawa.",
+"mode": "sedih",
+"mulai": 155.14,
+"selesai": 156.43
+},
+{
+"klip": 6,
+"kalimat": "Jangan ke atas, katanya. Besok pagi, lereng itu digali habis.",
+"mode": "tenang",
+"mulai": 156.93,
+"selesai": 161.67
+},
+{
+"klip": 6,
+"kalimat": "Seméru sudah berdiri. Dia nggak sempat melihat tangan Bu Tum gemetar.",
+"mode": "tenang",
+"mulai": 162.02,
+"selesai": 167.15
+},
+{
+"klip": 7,
+"kalimat": "Kata petugas, di atas cuma ada kabut dan tanah rawan.",
+"mode": "tenang",
+"mulai": 168.05,
+"selesai": 171.84
+},
+{
+"klip": 7,
+"kalimat": "Di balik kabut, gunungnya bolong.",
+"mode": "sedih",
+"mulai": 172.54,
+"selesai": 174.47
+},
+{
+"klip": 7,
+"kalimat": "Tambang raksasa. Lampunya menyala, truknya keluar masuk. Dua belas tahun, nggak pernah tidur.",
+"mode": "tenang",
+"mulai": 175.07,
+"selesai": 182.22
+},
+{
+"klip": 7,
+"kalimat": "Hutannya bukan terbakar. Hutannya dibakar. Supaya truknya bisa lewat.",
+"mode": "sedih",
+"mulai": 182.62,
+"selesai": 188.67
+},
+{
+"klip": 7,
+"kalimat": "Dan di bibir lubang itu, ada tiga nisan kayu. Bapaknya. Ibunya. Adiknya.",
+"mode": "sedih",
+"mulai": 189.27,
+"selesai": 195.55
+},
+{
+"klip": 7,
+"kalimat": "Besok pagi, giliran mereka yang digali.",
+"mode": "sedih",
+"mulai": 195.95,
+"selesai": 198.42
+},
+{
+"klip": 8,
+"kalimat": "Lalu ada suara besi diseret. Namanya Mandor Linggis.",
+"mode": "tenang",
+"mulai": 199.32,
+"selesai": 203.51
+},
+{
+"klip": 8,
+"kalimat": "Ilmunya cuma satu. Apa pun yang dia tusuk, runtuh ke bawah. Batu. Rumah. Orang.",
+"mode": "tenang",
+"mulai": 203.81,
+"selesai": 210.88
+},
+{
+"klip": 8,
+"kalimat": "Ini lahan kerja, katanya. Bukan kuburan. Linggisnya naik, tepat di atas nisan.",
+"mode": "tenang",
+"mulai": 211.28,
+"selesai": 217.54
+},
+{
+"klip": 8,
+"kalimat": "Seméru menyibak jubahnya. Lalu dia mencabut pénsilnya.",
+"mode": "tenang",
+"mulai": 218.04,
+"selesai": 221.94
+},
+{
+"klip": 9,
+"kalimat": "Pénsil ketemu linggis! Percikannya membelah kabut!",
+"mode": "tarung",
+"mulai": 222.74,
+"selesai": 226.0
+},
+{
+"klip": 9,
+"kalimat": "Seméru menebas, sekali, dua kali, tiga kali!",
+"mode": "tarung",
+"mulai": 226.3,
+"selesai": 228.61
+},
+{
+"klip": 9,
+"kalimat": "Mandor cuma tertawa. Dia nggak mengincar Seméru. Dia mengincar tanahnya!",
+"mode": "tarung",
+"mulai": 229.11,
+"selesai": 233.46
+},
+{
+"klip": 9,
+"kalimat": "Lerengnya terbelah! Dan Seméru jatuh, tiga puluh meter, ke perut gunung!",
+"mode": "tarung",
+"mulai": 234.06,
+"selesai": 238.84
+},
+{
+"klip": 10,
+"kalimat": "Gelap. Lalu atap guanya runtuh!",
+"mode": "tarung",
+"mulai": 240.04,
+"selesai": 241.87
+},
+{
+"klip": 10,
+"kalimat": "Seméru menahannya dengan batang pénsil! Lututnya masuk ke batu!",
+"mode": "tarung",
+"mulai": 242.22,
+"selesai": 246.57
+},
+{
+"klip": 10,
+"kalimat": "Mandor turun pelan-pelan. Di bawah sini cuma tanah, katanya. Nggak ada yang perlu diingat.",
+"mode": "sedih",
+"mulai": 247.37,
+"selesai": 254.77
+},
+{
+"klip": 10,
+"kalimat": "Batang pénsilnya mulai retak! Tinggal satu jalan!",
+"mode": "tarung",
+"mulai": 255.47,
+"selesai": 258.82
+},
+{
+"klip": 10,
+"kalimat": "Penghapusnya bisa menghilangkan apa saja. Tapi harganya, satu kenangan.",
+"mode": "tenang",
+"mulai": 259.22,
+"selesai": 264.54
+},
+{
+"klip": 10,
+"kalimat": "Batunya hilang.",
+"mode": "sedih",
+"mulai": 265.14,
+"selesai": 266.08
+},
+{
+"klip": 10,
+"kalimat": "Dan di kepalanya, ada yang ikut hilang. Suara ibunya, waktu memanggil dia makan.",
+"mode": "sedih",
+"mulai": 266.98,
+"selesai": 273.49
+},
+{
+"klip": 10,
+"kalimat": "Mulutnya masih bergerak. Suaranya sudah nggak ada.",
+"mode": "sedih",
+"mulai": 273.99,
+"selesai": 278.15
+},
+{
+"klip": 11,
+"kalimat": "Dia meraba dinding. Kasar. Itu bukan batu. Itu akar.",
+"mode": "sedih",
+"mulai": 279.35,
+"selesai": 284.2
+},
+{
+"klip": 11,
+"kalimat": "Akar jati. Mati dua belas tahun, tapi masih di situ.",
+"mode": "sedih",
+"mulai": 284.6,
+"selesai": 288.81
+},
+{
+"klip": 11,
+"kalimat": "Jadi desanya nggak pernah hilang. Cuma ditimbun.",
+"mode": "tenang",
+"mulai": 289.31,
+"selesai": 293.05
+},
+{
+"klip": 11,
+"kalimat": "Dan pénsil ini bisa menggambar ulang apa pun yang pernah benar-benar ada.",
+"mode": "tenang",
+"mulai": 293.55,
+"selesai": 299.06
+},
+{
+"klip": 12,
+"kalimat": "Jurus Gambar Ulang! Hutan Jati!",
+"mode": "jurus",
+"mulai": 300.26,
+"selesai": 302.68
+},
+{
+"klip": 12,
+"kalimat": "Akarnya meledak dari batu! Sepuluh pohon! Lima puluh! Seratus!",
+"mode": "tarung",
+"mulai": 303.38,
+"selesai": 309.2
+},
+{
+"klip": 12,
+"kalimat": "Hutan yang dibakar dua belas tahun lalu, berdiri lagi dalam tiga detik!",
+"mode": "tarung",
+"mulai": 309.6,
+"selesai": 313.77
+},
+{
+"klip": 12,
+"kalimat": "Dan di pucuk paling tinggi, ada anak yang dulu disuruh jangan lihat ke bawah.",
+"mode": "tenang",
+"mulai": 314.37,
+"selesai": 319.67
+},
+{
+"klip": 12,
+"kalimat": "Sekarang, dia lihat ke bawah!",
+"mode": "tarung",
+"mulai": 320.17,
+"selesai": 321.62
+},
+{
+"klip": 13,
+"kalimat": "Benturan pertama! Kabut di seluruh lembah tersapu!",
+"mode": "tarung",
+"mulai": 322.62,
+"selesai": 326.08
+},
+{
+"klip": 13,
+"kalimat": "Di bawah, satu pekerja mengenali hutan itu. Dia mematikan mesinnya. Lalu yang di sebelahnya. Lalu semuanya.",
+"mode": "tenang",
+"mulai": 326.48,
+"selesai": 334.9
+},
+{
+"klip": 13,
+"kalimat": "Benturan kedua! Mandor menusuk ke bawah! Tapi di udara, nggak ada yang bisa dia runtuhkan!",
+"mode": "tarung",
+"mulai": 335.6,
+"selesai": 342.69
+},
+{
+"klip": 13,
+"kalimat": "Benturan ketiga! Satu tebasan! Linggisnya patah!",
+"mode": "tarung",
+"mulai": 343.19,
+"selesai": 347.05
+},
+{
+"klip": 13,
+"kalimat": "Hutan itu menutup mulut tambang rapat-rapat!",
+"mode": "tarung",
+"mulai": 347.65,
+"selesai": 349.92
+},
+{
+"klip": 14,
+"kalimat": "Lalu garisnya putus, dan hutannya hilang lagi.",
+"mode": "sedih",
+"mulai": 351.12,
+"selesai": 354.52
+},
+{
+"klip": 14,
+"kalimat": "Tapi lubangnya sudah tertimbun. Dan tiga nisan itu masih berdiri.",
+"mode": "tenang",
+"mulai": 355.02,
+"selesai": 360.05
+},
+{
+"klip": 14,
+"kalimat": "Mandor lari. Kertasnya jatuh. Surat izin tambang.",
+"mode": "tenang",
+"mulai": 360.65,
+"selesai": 364.74
+},
+{
+"klip": 14,
+"kalimat": "Jadi bencana itu, ada izinnya.",
+"mode": "sedih",
+"mulai": 365.14,
+"selesai": 367.37
+},
+{
+"klip": 14,
+"kalimat": "Ada lima tanda tangan. Semuanya sudah digosok. Seméru mengarsirnya, dan satu nama muncul. Nama si Mandor.",
+"mode": "tenang",
+"mulai": 367.97,
+"selesai": 376.98
+},
+{
+"klip": 14,
+"kalimat": "Satu ketemu. Tinggal empat.",
+"mode": "tenang",
+"mulai": 377.48,
+"selesai": 379.48
+},
+{
+"klip": 15,
+"kalimat": "Malam itu, dia menulis nama pertama di bukunya. Embah Karso.",
+"mode": "tenang",
+"mulai": 380.48,
+"selesai": 385.12
+},
+{
+"klip": 15,
+"kalimat": "Di halaman sebelahnya, ada coretan lama. Coretan itu berkedip.",
+"mode": "tenang",
+"mulai": 385.52,
+"selesai": 390.24
+},
+{
+"klip": 15,
+"kalimat": "Seméru ikut berkedip.",
+"mode": "tenang",
+"mulai": 390.94,
+"selesai": 392.21
+},
+{
+"klip": 15,
+"kalimat": "Lalu coretan itu melompat keluar, dan menunjuk tanda tangan yang kedua.",
+"mode": "tenang",
+"mulai": 392.81,
+"selesai": 397.8
+},
+{
+"klip": 15,
+"kalimat": "Di sebelahnya ada cap. Gambar timbangan.",
+"mode": "tenang",
+"mulai": 398.2,
+"selesai": 401.26
+}
+]

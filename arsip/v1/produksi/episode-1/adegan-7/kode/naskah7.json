@@ -1,0 +1,132 @@
+[
+ {
+  "teks": "Tiap tahun lukisannya selalu sama.",
+  "tempo": 0.89,
+  "ejaan": [
+   "Tiap tahun, lukisannya selalu sama.",
+   "Tiap tahun lukisannya selalu sama."
+  ],
+  "ambil": 4
+ },
+ {
+  "teks": "Danau.",
+  "tempo": 0.86,
+  "ejaan": [
+   "Danau."
+  ],
+  "ambil": 6
+ },
+ {
+  "teks": "Rumah.",
+  "tempo": 0.86,
+  "ejaan": [
+   "Rumah."
+  ],
+  "ambil": 6
+ },
+ {
+  "teks": "Gunung.",
+  "tempo": 0.86,
+  "ejaan": [
+   "Gunung."
+  ],
+  "ambil": 6
+ },
+ {
+  "teks": "Danau. Rumah. Gunung.",
+  "tempo": 0.86,
+  "ejaan": [
+   "Danau. Rumah. Gunung.",
+   "Danau... Rumah... Gunung."
+  ],
+  "ambil": 4
+ },
+ {
+  "teks": "Tahun ini beda.",
+  "tempo": 0.86,
+  "ejaan": [
+   "Tahun ini, beda.",
+   "Tahun ini beda."
+  ],
+  "ambil": 4
+ },
+ {
+  "teks": "Ada garis merah tumbuh dari dasar danau.",
+  "tempo": 0.88,
+  "ejaan": [
+   "Ada garis merah, tumbuh dari dasar danau.",
+   "Ada garis merah tumbuh dari dasar danau."
+  ],
+  "ambil": 4
+ },
+ {
+  "teks": "Naik ke tepi.",
+  "tempo": 0.88,
+  "ejaan": [
+   "Naik ke tepi."
+  ],
+  "ambil": 6
+ },
+ {
+  "teks": "Naik ke lereng.",
+  "tempo": 0.88,
+  "ejaan": [
+   "Naik ke léréng.",
+   "Naik ke lereng."
+  ],
+  "ambil": 4
+ },
+ {
+  "teks": "Lalu berhenti di satu titik, persis di makam keluarganya.",
+  "tempo": 0.86,
+  "ejaan": [
+   "Lalu berhenti di satu titik, persis di makam keluarganya.",
+   "Lalu berhenti di satu titik. Persis di makam keluarganya."
+  ],
+  "ambil": 4
+ },
+ {
+  "teks": "Semeru melihat ke kanvas.",
+  "tempo": 0.88,
+  "ejaan": [
+   "Seméru melihat ke kanvas.",
+   "Seméru, melihat ke kanvas."
+  ],
+  "ambil": 4
+ },
+ {
+  "teks": "Lalu ke lereng.",
+  "tempo": 0.86,
+  "ejaan": [
+   "Lalu, ke léréng.",
+   "Lalu ke lereng."
+  ],
+  "ambil": 4
+ },
+ {
+  "teks": "Di sana cuma ada kabut.",
+  "tempo": 0.86,
+  "ejaan": [
+   "Di sana, cuma ada kabut.",
+   "Di sana cuma ada kabut."
+  ],
+  "ambil": 4
+ },
+ {
+  "teks": "Jalan ke sana ditutup sejak bencana.",
+  "tempo": 0.88,
+  "ejaan": [
+   "Jalan ke sana ditutup, sejak bencana.",
+   "Jalan ke sana ditutup sejak bencana."
+  ],
+  "ambil": 4
+ },
+ {
+  "teks": "Kata petugas, tanahnya masih rawan.",
+  "tempo": 0.86,
+  "ejaan": [
+   "Kata petugas, tanahnya masih rawan."
+  ],
+  "ambil": 6
+ }
+]

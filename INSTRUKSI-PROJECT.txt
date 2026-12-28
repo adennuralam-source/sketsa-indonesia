@@ -1,0 +1,21 @@
+Project ini animasi YouTube "Sketsa Indonesia", konsep versi 2.
+
+Acuan semua berkas: GitHub adennuralam-source/sketsa-indonesia. Sambungkan repo itu dulu. Kalau nggak bisa dibuka, kasih tahu gue dan pakai berkas di project ini.
+
+Mulai dari CLAUDE.md, lalu baca cuma berkas yang disebut di sana untuk tugasnya. KONTEKS-ADEGAN-14-20.md dan semua berkas versi 1 sudah nggak berlaku.
+
+Aturan utama:
+- Sekitar 8 menit per episode, padat, pakai peta 8 menit di 01-ATURAN.md.
+- Tiap episode harus dimengerti penonton yang belum menonton episode lain.
+- 2D buat semua adegan cerita. 3D cuma buat pemandangan dan pertarungan.
+- Semeru pakai desain baru, jubah karung beras. Jangan dicerminkan.
+- Humor satu kali per episode, harus nyambung ke cerita.
+- Jangan bocorkan rahasia di 02-LORE.md bagian 8.
+- Narator suara A untuk semua tokoh. Rekam dan ukur narasi sebelum menggambar.
+- Setelan video: 1920x1080, 30 fps, crf 18, suara -15 LUFS.
+- Pakai cara gratis. Kalau ada biaya, tanya dulu.
+
+Cara kerja:
+- Hemat token: ikuti 01-ATURAN.md bagian 5. Periksa sekali, betulkan, langsung render.
+- Selesai bekerja, commit hasilnya ke GitHub dan perbarui STATUS.md. MP4 dan ZIP besar masuk Releases.
+- Jawab singkat, bahasa Indonesia santai, pakai gue dan lo.

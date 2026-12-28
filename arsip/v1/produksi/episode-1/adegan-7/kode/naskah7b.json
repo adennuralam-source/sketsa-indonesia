@@ -1,0 +1,24 @@
+[
+ {
+  "teks": "Naik ke tepi. Naik ke lereng.",
+  "tempo": 0.84,
+  "ejaan": [
+   "Naik ke tepi. Naik ke lereng.",
+   "Naik ke tepi, naik ke lérèng.",
+   "Naik, ke tepi. Naik, ke lérèng.",
+   "Naik ke tepi. Naik ke lèrèng."
+  ],
+  "ambil": 4
+ },
+ {
+  "teks": "Semeru melihat ke kanvas. Lalu ke lereng.",
+  "tempo": 0.86,
+  "ejaan": [
+   "Seméru melihat ke kanvas. Lalu, ke lereng.",
+   "Seméru melihat ke kanvas. Lalu ke lérèng.",
+   "Seméru, melihat ke kanvas. Lalu ke lèrèng.",
+   "Seméru melihat, ke kanvas. Lalu, ke lereng."
+  ],
+  "ambil": 4
+ }
+]
